@@ -11,3 +11,5 @@ Fantasy World Cup 2026 was a fantasy game for the 48-team, 1,248-player 2026 FIF
 - **Design:** rules, scoring system, roster structure, and the list and pitch lineup views
 - **Build:** the system architecture for stat ingestion and for filtering stats into scoring
 - **Run:** kept stats populating and scoring correct, and added new players throughout the tournament
+
+<img width="2692" height="1196" alt="Fantasy FC Scores" src="https://github.com/user-attachments/assets/212dd7de-d2e8-4ff6-97ba-c5c99d220d0e" />
