@@ -12,6 +12,9 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
 - **Build:** Stat ingestion pipeline and scoring transformation logic
 - **Run:** Live stat refreshes, scoring QA, and mid-tournament player additions
 
+<details>
+<summary>Project screenshots &amp; scoring views</summary>
+
 <p align="center">
   <img width="850" alt="Fantasy World Cup 2026 Match Scoring" src="https://github.com/user-attachments/assets/4b66575c-d61b-4423-b3d5-25f228ac389d" />
 </p>
@@ -20,9 +23,6 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
   <img width="410" alt="Fantasy World Cup 2026 Pitch View" src="https://github.com/user-attachments/assets/7ce4c725-a20d-48b0-87a4-75617ad74343" />
   <img width="410" alt="Fantasy World Cup 2026 Scoring" src="https://github.com/user-attachments/assets/a4f74012-bbe7-43aa-b7f3-8f773d1dc5a4" />
 </p>
-
-<details>
-<summary>Player pool &amp; roster selection views</summary>
 
 <p align="center">
   <img width="820" alt="Fantasy World Cup 2026 List View" src="https://github.com/user-attachments/assets/e01c57f8-a0be-467d-94f9-c48157f72a25" />
