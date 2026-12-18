@@ -5,12 +5,13 @@ Product Manager & Business Analyst (Washington, DC) — 0→1 product builder ac
 Software professional with experience taking products from zero to one and supporting them through live operations. Combines Agile delivery, data analysis, and AI-assisted workflows to ship practical software.
 
 ## Fantasy World Cup 2026
-Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—covering market research, rules and scoring design, data architecture, UI layout, and tournament operations.
+Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—covering market research, rules and scoring design, data architecture, UI layout, and tournament operations. [Read the full case study & architecture](https://github.com/RobMcI16/Fantasy-FIFA-World-Cup-2026)
 
 - **Research:** Surveys and user interviews with existing fantasy soccer players
 - **Design:** Ruleset, scoring weights, squad rules, and list/pitch lineup views
 - **Build:** Stat ingestion pipeline and scoring transformation logic
 - **Run:** Live stat refreshes, scoring QA, and mid-tournament player additions
+
 
 <details>
 <summary>Project screenshots &amp; scoring views</summary>
