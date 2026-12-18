@@ -18,7 +18,7 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
 <br />
 
 <p align="center">
-  <strong>1. Match Scoring Spreadsheet</strong><br />
+  <strong> Match Scoring Spreadsheet</strong><br />
   <sub>Raw player-level match stats and calculated fantasy point totals across teams and positions.</sub><br /><br />
   <img width="760" alt="Fantasy World Cup 2026 Match Scoring Spreadsheet" src="https://github.com/user-attachments/assets/4b66575c-d61b-4423-b3d5-25f228ac389d" />
 </p>
@@ -26,7 +26,7 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
 <br />
 
 <p align="center">
-  <strong>2. Pitch Lineup View</strong><br />
+  <strong> Pitch Lineup View</strong><br />
   <sub>Interactive 11-a-side formation display with budget tracking and position limits.</sub><br /><br />
   <img width="760" alt="Fantasy World Cup 2026 Pitch View" src="https://github.com/user-attachments/assets/7ce4c725-a20d-48b0-87a4-75617ad74343" />
 </p>
@@ -34,7 +34,7 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
 <br />
 
 <p align="center">
-  <strong>3. Position Scoring Matrix</strong><br />
+  <strong> Position Scoring Matrix</strong><br />
   <sub>Point values per stat category for attackers, midfielders, defenders, and goalkeepers.</sub><br /><br />
   <img width="760" alt="Fantasy World Cup 2026 Scoring Matrix" src="https://github.com/user-attachments/assets/a4f74012-bbe7-43aa-b7f3-8f773d1dc5a4" />
 </p>
@@ -42,7 +42,7 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
 <br />
 
 <p align="center">
-  <strong>4. List View &amp; Roster Selection</strong><br />
+  <strong> List View &amp; Roster Selection</strong><br />
   <sub>Searchable, filterable player picker displaying price, club/role bio, and selection controls.</sub><br /><br />
   <img width="760" alt="Fantasy World Cup 2026 List View" src="https://github.com/user-attachments/assets/e01c57f8-a0be-467d-94f9-c48157f72a25" />
 </p>
