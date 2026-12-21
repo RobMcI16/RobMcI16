@@ -19,7 +19,7 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
 <br />
 
 <p align="center">
-  <strong> Match Scoring Spreadsheet</strong><br />
+  <strong> PLayer Scoring Database </strong><br />
   <sub>Raw player-level match stats and calculated fantasy point totals across teams and positions.</sub><br /><br />
   <img width="760" alt="Fantasy World Cup 2026 Match Scoring Spreadsheet" src="https://github.com/user-attachments/assets/4b66575c-d61b-4423-b3d5-25f228ac389d" />
 </p>
