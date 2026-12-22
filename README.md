@@ -51,4 +51,47 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
 </details>
 
 ## Fantasy Brock University
-Fantasy game built to promote University Women's and Men's Athletics—covering data logistics, gamification setup, game variances, and marketing.
+Fantasy game built to promote University Women's and Men's Athletics—covering data logistics, gamification setup, game variances, and marketing[cite: 13, 14, 15, 16].
+
+- **Data logistics:** Structured multi-sport stat sheets and automated fantasy point (FP) rollups across athletes
+- **Gamification setup:** Designed sport-specific scoring matrices and roster-entry workflows across volleyball, hockey, and basketball
+- **Game variances:** Adapted position rules, bonus thresholds, and asset-upload pipelines to handle sport-level differences
+- **Marketing:** Packaged league standings, team branding, and stat leaders for Brock Badgers engagement[cite: 13, 14, 15, 16]
+
+<details>
+<summary>Project screenshots &amp; scoring views</summary>
+
+<br />
+
+<p align="center">
+  <strong> Volleyball Scoring Architecture</strong><br />
+  <sub>Athlete-level box-score columns (kills, blocks, digs, serves) mapped into calculated fantasy point totals.</sub><br /><br />
+  <img width="760" alt="Fantasy Brock University Volleyball Scoring Architecture" src="PASTE_GITHUB_ASSET_URL_VOLLEYBALL_SCORING" />
+</p>
+
+<br />
+
+<p align="center">
+  <strong> Sport Scoring Rules</strong><br />
+  <sub>Point values and bonus thresholds across volleyball, hockey (skaters and goalies), and basketball.</sub><br /><br />
+  <img width="760" alt="Fantasy Brock University Scoring Rules" src="PASTE_GITHUB_ASSET_URL_SCORING_RULES" />
+</p>
+
+<br />
+
+<p align="center">
+  <strong> League Standings &amp; Stat Leaders</strong><br />
+  <sub>SPMA 3PO2 Fantasy League hub showing Brock Badgers branding, navigation tabs, and top scorers.</sub><br /><br />
+  <img width="760" alt="Fantasy Brock University Stat Leaders" src="PASTE_GITHUB_ASSET_URL_STAT_LEADERS" />
+</p>
+
+<br />
+
+<p align="center">
+  <strong> Player Inserts &amp; Asset Manager</strong><br />
+  <sub>Admin workflow for editing athlete metadata, position tags, and uploaded graphic assets.</sub><br /><br />
+  <img width="760" alt="Fantasy Brock University Player Inserts" src="PASTE_GITHUB_ASSET_URL_PLAYER_INSERTS" />
+</p>
+
+</details>
+
