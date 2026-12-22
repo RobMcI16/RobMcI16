@@ -49,3 +49,6 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
 </p>
 
 </details>
+
+## Fantasy Brock University
+Fantasy game built to promote University Women's and Men's Athletics—covering data logistics, gamification setup, game variances, and marketing.
