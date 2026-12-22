@@ -51,58 +51,48 @@ Fantasy game built for the 48-team, 1,248-player 2026 FIFA Men's World Cup—cov
 </details>
 
 ## Fantasy Brock University
-Fantasy game built to promote University Women's and Men's Athletics—covering data logistics, gamification setup, game variances, and marketing[cite: 13, 14, 15, 16].
+
+A fantasy game built to promote Brock University's women's and men's athletics, covering data logistics, gamification setup, game variances, and marketing.
 
 - **Data logistics:** Structured multi-sport stat sheets and automated fantasy point (FP) rollups across athletes
 - **Gamification setup:** Designed sport-specific scoring matrices and roster-entry workflows across volleyball, hockey, and basketball
-- **Game variances:** Adapted position rules, bonus thresholds, and asset-upload pipelines to handle sport-level differences
-- **Marketing:** Packaged league standings, team branding, and stat leaders for Brock Badgers engagement[cite: 13, 14, 15, 16]
+- **Game variances:** Adapted position rules, bonus thresholds, and asset-upload pipelines to handle differences between sports
+- **Marketing:** Packaged league standings, team branding, and stat leaders to drive Brock Badgers engagement
 
 <details>
-<summary>Project screenshots &amp; scoring views</summary>
+<summary>Project screenshots and scoring views</summary>
 
 <br />
 
 <p align="center">
-  <strong> Volleyball Scoring Architecture</strong><br />
+  <strong>Volleyball Scoring Architecture</strong><br />
   <sub>Athlete-level box-score columns (kills, blocks, digs, serves) mapped into calculated fantasy point totals.</sub><br /><br />
-  <img width="760" alt="Fantasy Brock University Volleyball Scoring Architecture" src="PASTE_GITHUB_ASSET_URL_VOLLEYBALL_SCORING" />
+  <img width="760" alt="Fantasy Brock volleyball scoring architecture" src="https://github.com/user-attachments/assets/d4679e69-6b73-4e9a-9999-6111c0f81f0b" />
 </p>
 
 <br />
 
 <p align="center">
-  <strong> Sport Scoring Rules</strong><br />
+  <strong>Sport Scoring Rules</strong><br />
   <sub>Point values and bonus thresholds across volleyball, hockey (skaters and goalies), and basketball.</sub><br /><br />
-  <img width="760" alt="Fantasy Brock University Scoring Rules" src="PASTE_GITHUB_ASSET_URL_SCORING_RULES" />
+  <img width="760" alt="Fantasy Brock scoring rules" src="https://github.com/user-attachments/assets/743301c8-781a-4381-b062-650e58900015" />
 </p>
 
 <br />
 
 <p align="center">
-  <strong> League Standings &amp; Stat Leaders</strong><br />
+  <strong>League Standings and Stat Leaders</strong><br />
   <sub>SPMA 3PO2 Fantasy League hub showing Brock Badgers branding, navigation tabs, and top scorers.</sub><br /><br />
-  <img width="760" alt="Fantasy Brock University Stat Leaders" src="PASTE_GITHUB_ASSET_URL_STAT_LEADERS" />
+  <img width="760" alt="Fantasy Brock stat leaders" src="https://github.com/user-attachments/assets/6b23eca7-3a78-4224-a0a0-2e65c45963e2" />
 </p>
 
 <br />
 
 <p align="center">
-  <strong> Player Inserts &amp; Asset Manager</strong><br />
+  <strong>Player Inserts and Asset Manager</strong><br />
   <sub>Admin workflow for editing athlete metadata, position tags, and uploaded graphic assets.</sub><br /><br />
-  <img width="760" alt="Fantasy Brock University Player Inserts" src="PASTE_GITHUB_ASSET_URL_PLAYER_INSERTS" />
+  <img width="760" alt="Fantasy Brock player inserts" src="https://github.com/user-attachments/assets/11a9865b-e6bb-494f-87e4-6a6586e2605f" />
 </p>
-
-
-<img width="860" height="1590" alt="Fantasy Brock Scoring Rules" src="https://github.com/user-attachments/assets/743301c8-781a-4381-b062-650e58900015" />
-
-<img width="1736" height="1076" alt="Fantasy Brock Player Inserts" src="https://github.com/user-attachments/assets/11a9865b-e6bb-494f-87e4-6a6586e2605f" />
-
-<img width="1708" height="1386" alt="Fantasy Brock Stat Leaders" src="https://github.com/user-attachments/assets/6b23eca7-3a78-4224-a0a0-2e65c45963e2" />
-
-
-<img width="2700" height="982" alt="Fantasy Brock Volleyball Scoring Architecture" src="https://github.com/user-attachments/assets/d4679e69-6b73-4e9a-9999-6111c0f81f0b" />
-
 
 </details>
 
